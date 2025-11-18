@@ -1,0 +1,13 @@
+# Ignore virtual env
+venv/
+.env
+*.env
+__pycache__/
+voice_db/
+memory/
+logs/
+*.db
+*.sqlite
+*.sqlite3
+.DS_Store
+*.log
